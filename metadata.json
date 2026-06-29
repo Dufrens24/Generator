@@ -1,0 +1,6 @@
+{
+  "name": "Подорожній Лист",
+  "description": "Генератор подорожніх листів за літражем та випадковими маршрутами",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
